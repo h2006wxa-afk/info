@@ -1,4 +1,3 @@
-(https://github.com/user-attachments/files/35644553/index.html)
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
