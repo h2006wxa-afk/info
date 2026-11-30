@@ -21,7 +21,7 @@
       justify-content: center;
       padding: 24px 16px;
     }
-    .card {
+    .{
       width: 100%;
       max-width: 520px;          /* خیلی بزرگ‌تر شد */
       background-color: #141414;
