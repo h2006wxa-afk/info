@@ -1,5 +1,4 @@
 [index.html](https://github.com/user-attachments/files/35642978/index.html)
-# my_nfc_card<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
