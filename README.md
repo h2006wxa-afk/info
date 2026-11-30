@@ -1,3 +1,4 @@
+[index.html](https://github.com/user-attachments/files/35644553/index.html)
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
@@ -19,66 +20,66 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 20px 16px;
+      padding: 24px 16px;
     }
     .card {
       width: 100%;
-      max-width: 360px;
+      max-width: 520px;          /* خیلی بزرگ‌تر شد */
       background-color: #141414;
       border: 1px solid #2a2a2a;
-      border-radius: 20px;
-      padding: 36px 22px 28px;
+      border-radius: 28px;
+      padding: 56px 36px 44px;   /* پدینگ بیشتر */
       text-align: center;
       position: relative;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      box-shadow: 0 28px 56px rgba(0,0,0,0.55);
     }
     .red-line {
       position: absolute;
       top: 0;
       left: 0;
       right: 0;
-      height: 4px;
+      height: 5px;
       background-color: #e11d48;
-      border-radius: 20px 20px 0 0;
+      border-radius: 28px 28px 0 0;
     }
     .name {
-      font-size: 26px;
+      font-size: 36px;           /* اسم بزرگ‌تر */
       font-weight: bold;
-      margin: 18px 0 6px;
+      margin: 28px 0 10px;
       color: #ffffff;
     }
     .title {
-      font-size: 14px;
+      font-size: 18px;           /* عنوان بزرگ‌تر */
       color: #999999;
-      margin-bottom: 28px;
+      margin-bottom: 40px;
     }
     .links {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 18px;                 /* فاصله بیشتر بین دکمه‌ها */
     }
     .links a {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
+      gap: 16px;
       background-color: #1a1a1a;
       border: 1px solid #2a2a2a;
       color: #ffffff;
       text-decoration: none;
-      padding: 15px 18px;
-      border-radius: 14px;
-      font-size: 15px;
+      padding: 20px 24px;        /* دکمه‌های بزرگ‌تر */
+      border-radius: 18px;
+      font-size: 18px;
       font-weight: 500;
-      transition: border-color 0.2s;
+      transition: border-color 0.2s, background-color 0.2s;
     }
     .links a:active {
       border-color: #e11d48;
       background-color: #1f1f1f;
     }
     .icon {
-      width: 22px;
-      height: 22px;
+      width: 28px;               /* آیکون‌ها بزرگ‌تر */
+      height: 28px;
       flex-shrink: 0;
     }
     .icon svg {
@@ -108,7 +109,8 @@
       <a href="https://t.me/hossein8x">
         <span class="icon">
           <svg viewBox="0 0 24 24">
-            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061
+3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
           </svg>
         </span>
         تلگرام
